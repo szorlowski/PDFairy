@@ -1,0 +1,43 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# Rust / Cargo (root-level, in case of workspace)
+/target/
+
+# Tauri
+src-tauri/target/
+src-tauri/gen/schemas
+
+# Environment & secrets
+*.local
+.env
+.env.*
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# JetBrains / RustRover
+.idea
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Rust specific
+**/*.rs.bk
+
+# TypeScript
+*.tsbuildinfo
